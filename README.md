@@ -287,7 +287,7 @@ class MainActivity : AppCompatActivity() {
 # Output
 ### Home Screen
 
-![Home Screen](Screenshot%202026-08-31%20194046.png)
+![Home Screen](Screenshot%202026-08-31%20194133.png)
 
 ### Toast Screen
 
@@ -295,7 +295,7 @@ class MainActivity : AppCompatActivity() {
 
 ### Snackbar Screen
 
-![Snackbar Screen](Screenshot%202026-08-31%20194133.png)
+![Snackbar Screen](Screenshot%202026-08-31%20194046.png)
 
 
 # Result
