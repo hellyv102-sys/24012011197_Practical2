@@ -285,17 +285,18 @@ class MainActivity : AppCompatActivity() {
 ---
 
 # Output
+### Home Screen
 
-1. Yellow background screen appears.
-2. "Hello World" displayed at center.
-3. Text color is Holo Blue Bright.
-4. Text size is 27sp.
-5. Text style is Bold and Italic.
-6. Toast message appears.
-7. Snackbar message appears.
-8. All Activity Life Cycle methods are displayed in Logcat.
+![Home Screen](Screenshot%202026-08-31%20194046.png)
 
----
+### Toast Screen
+
+![Toast Screen](Screenshot%202026-08-31%20194121.png)
+
+### Snackbar Screen
+
+![Snackbar Screen](Screenshot%202026-08-31%20194133.png)
+
 
 # Result
 
